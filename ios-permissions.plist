@@ -1,0 +1,22 @@
+<!-- Add these to ios/App/App/Info.plist -->
+
+<key>NSLocationWhenInUseUsageDescription</key>
+<string>She-Guard needs location access to send your location during emergencies</string>
+
+<key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
+<string>She-Guard needs location access to track your safety and send alerts</string>
+
+<key>NSCameraUsageDescription</key>
+<string>She-Guard needs camera access to record evidence during incidents</string>
+
+<key>NSMicrophoneUsageDescription</key>
+<string>She-Guard needs microphone access to record audio evidence</string>
+
+<key>NSPhotoLibraryUsageDescription</key>
+<string>She-Guard needs photo library access to save evidence</string>
+
+<key>NSContactsUsageDescription</key>
+<string>She-Guard needs contacts access to add emergency contacts</string>
+
+<key>NSSpeechRecognitionUsageDescription</key>
+<string>She-Guard needs speech recognition for voice commands</string>

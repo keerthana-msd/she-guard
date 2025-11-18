@@ -1,0 +1,59 @@
+{
+  "name": "she-guard-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "She-Guard Companion React Web Frontend",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build",
+    "test": "react-scripts test",
+    "eject": "react-scripts eject",
+    "mobile:init": "npx cap init 'She Guard' 'com.sheguard.app'",
+    "mobile:build": "npm run build && npx cap sync",
+    "mobile:android": "npx cap run android",
+    "mobile:ios": "npx cap run ios",
+    "mobile:sync": "npx cap sync"
+  },
+  "keywords": [
+    "react",
+    "safety",
+    "women",
+    "she-guard"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "ajv": "^8.12.0",
+    "ajv-keywords": "^5.1.0",
+    "axios": "^1.4.0",
+    "framer-motion": "^12.23.12",
+    "lucide-react": "^0.542.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-icons": "^4.10.1",
+    "react-refresh": "^0.17.0",
+    "react-router-dom": "^6.17.0",
+    "react-scripts": "^5.0.1",
+    "react-toastify": "^9.1.3",
+    "socket.io-client": "^4.7.2",
+    "styled-components": "^5.3.11"
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.4.21",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^3.4.17"
+  }
+}

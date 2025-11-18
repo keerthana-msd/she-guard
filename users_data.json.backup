@@ -1,0 +1,164 @@
+{
+  "total_users": 10,
+  "last_updated": "2025-09-27T10:01:04.200559",
+  "users": [
+    {
+      "id": 1,
+      "username": "exampleuser",
+      "email": "user@example.com",
+      "phone": null,
+      "address": null,
+      "created_at": "2025-08-21T08:43:31.242171",
+      "status": "active",
+      "avatar_url": null,
+      "emergency_contacts": [],
+      "emergency_count": 0,
+      "last_updated": "2025-09-27T10:01:04.200559"
+    },
+    {
+      "id": 2,
+      "username": "exampleuser1",
+      "email": "user1@example.com",
+      "phone": null,
+      "address": null,
+      "created_at": "2025-08-21T08:44:37.223806",
+      "status": "active",
+      "avatar_url": null,
+      "emergency_contacts": [],
+      "emergency_count": 0,
+      "last_updated": "2025-09-27T10:01:04.200559"
+    },
+    {
+      "id": 3,
+      "username": "exampleuser7",
+      "email": "user7@example.com",
+      "phone": null,
+      "address": null,
+      "created_at": "2025-08-21T09:17:23.459765",
+      "status": "active",
+      "avatar_url": null,
+      "emergency_contacts": [
+        {
+          "name": "Friend Name",
+          "phone": "1234567890",
+          "email": null,
+          "relationship": "Guardian"
+        }
+      ],
+      "emergency_count": 0,
+      "last_updated": "2025-09-27T10:01:04.200559"
+    },
+    {
+      "id": 4,
+      "username": "keerthana sp",
+      "email": "keerthanasp79@gmail.com",
+      "phone": null,
+      "address": null,
+      "created_at": "2025-08-29T11:28:07.404634",
+      "status": "active",
+      "avatar_url": null,
+      "emergency_contacts": [
+        {
+          "name": "pavithra(mom)",
+          "phone": "9986570181",
+          "email": null,
+          "relationship": "Guardian"
+        }
+      ],
+      "emergency_count": 0,
+      "last_updated": "2025-09-27T10:01:04.200559"
+    },
+    {
+      "id": 5,
+      "username": "testuser",
+      "email": "test@example.com",
+      "phone": null,
+      "address": null,
+      "created_at": "2025-09-06T11:04:53.924007",
+      "status": "active",
+      "avatar_url": null,
+      "emergency_contacts": [
+        {
+          "name": "Test Guardian",
+          "phone": "+919876543210",
+          "email": "guardian@example.com",
+          "relationship": "Guardian"
+        }
+      ],
+      "emergency_count": 0,
+      "last_updated": "2025-09-27T10:01:04.200559"
+    },
+    {
+      "id": 6,
+      "username": "KEERTHANA S P NEW",
+      "email": "keerthanasp79new@gmail.com",
+      "phone": "7204587427",
+      "address": "14th cross kanshiram nagar near ms palya",
+      "created_at": "2025-09-06T11:27:14.278362",
+      "status": "active",
+      "avatar_url": null,
+      "emergency_contacts": [],
+      "emergency_count": 0,
+      "last_updated": "2025-09-27T10:01:04.200559"
+    },
+    {
+      "id": 7,
+      "username": "TestUser123",
+      "email": "testuser123@example.com",
+      "phone": null,
+      "address": null,
+      "created_at": "2025-09-06T11:33:19.010079",
+      "status": "active",
+      "avatar_url": null,
+      "emergency_contacts": [],
+      "emergency_count": 0,
+      "last_updated": "2025-09-27T10:01:04.200559"
+    },
+    {
+      "id": 8,
+      "username": "pavithra",
+      "email": "pavithras7777@gmail.com",
+      "phone": "",
+      "address": "",
+      "created_at": "2025-09-08T05:54:22.063148",
+      "status": "active",
+      "avatar_url": null,
+      "emergency_contacts": [
+        {
+          "name": "keerthana",
+          "phone": "7204587427",
+          "email": "keerthanasp79@gmail.com",
+          "relationship": "Guardian"
+        }
+      ],
+      "emergency_count": 0,
+      "last_updated": "2025-09-27T10:01:04.200559"
+    },
+    {
+      "id": 9,
+      "username": "Updated Name",
+      "email": "newemail@example.com",
+      "phone": "+91 98765 43210",
+      "address": "123 New Address, Bangalore, Karnataka",
+      "created_at": "2025-09-19T12:02:16.073614",
+      "status": "active",
+      "avatar_url": "/static/avatar_9_mahi.webp",
+      "emergency_contacts": [],
+      "emergency_count": 0,
+      "last_updated": "2025-09-27T10:01:04.200559"
+    },
+    {
+      "id": 10,
+      "username": "John Doe",
+      "email": "john@example.com",
+      "phone": null,
+      "address": null,
+      "created_at": "2025-09-22T08:22:13.115905",
+      "status": "active",
+      "avatar_url": null,
+      "emergency_contacts": [],
+      "emergency_count": 0,
+      "last_updated": "2025-09-27T10:01:04.200559"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>SOS Test</title>
+</head>
+<body>
+    <h1>SOS Test Page</h1>
+    <button onclick="testSOS()">Test SOS</button>
+    <div id="result"></div>
+
+    <script>
+        async function testSOS() {
+            const result = document.getElementById('result');
+            result.innerHTML = 'Testing...';
+            
+            try {
+                // First test basic connection
+                const testResponse = await fetch('http://localhost:5000/api/sos/test');
+                console.log('Test endpoint:', testResponse.status);
+                
+                // Login first
+                const loginResponse = await fetch('http://localhost:5000/api/auth/login', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                    },
+                    body: JSON.stringify({
+                        email: 'pavithras7777@gmail.com',
+                        password: 'your_password_here'  // Replace with actual password
+                    })
+                });
+                
+                if (!loginResponse.ok) {
+                    result.innerHTML = 'Login failed: ' + loginResponse.status;
+                    return;
+                }
+                
+                const loginData = await loginResponse.json();
+                const token = loginData.access_token;
+                
+                // Send SOS
+                const sosResponse = await fetch('http://localhost:5000/api/sos/send', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                        'Authorization': 'Bearer ' + token
+                    },
+                    body: JSON.stringify({
+                        location: { lat: 12.9716, lng: 77.5946 },
+                        details: 'Test SOS from HTML page',
+                        timestamp: new Date().toISOString()
+                    })
+                });
+                
+                const sosData = await sosResponse.json();
+                result.innerHTML = 'SOS Result: ' + JSON.stringify(sosData, null, 2);
+                
+            } catch (error) {
+                result.innerHTML = 'Error: ' + error.message;
+                console.error('Error:', error);
+            }
+        }
+    </script>
+</body>
+</html>
